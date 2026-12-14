@@ -1,0 +1,16 @@
+{
+    "features": [
+        "Cycle",
+        "ICA_Mean",
+        "ICA_Area",
+        "ICA_Std"
+    ],
+    "target": "SOH",
+    "sequence_length": 10,
+    "batteries": [
+        "B0005",
+        "B0006",
+        "B0007",
+        "B0018"
+    ]
+}
