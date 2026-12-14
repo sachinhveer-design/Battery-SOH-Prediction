@@ -326,23 +326,4 @@ st.download_button(
     mime="text/csv",
 )
 
-st.markdown("""
-<div style="text-align:center; color:#64748b; padding:25px 0 5px 0;">
-  MLDL Course Project • NASA Lithium-Ion Battery Dataset • SOH Prediction
-</div>
-""", unsafe_allow_html=True)
-st.markdown("""
-<style>
-[data-testid="stHeader"] {
-    display: none;
-}
 
-[data-testid="stToolbar"] {
-    display: none;
-}
-
-[data-testid="stDecoration"] {
-    display: none;
-}
-</style>
-""", unsafe_allow_html=True)
